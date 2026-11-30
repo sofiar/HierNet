@@ -1,6 +1,4 @@
 
-🛑 **ATTENTION**: This project is currently in progress.
-
 # Hierarchical Model for image classification
 This repository provides a Python library for trining and evaluating hierarchical CNN for image classification. It includes implementations of flat CNN models and branch CNN (BCNN) architectures that leverage hierarchical structures.
 
@@ -48,19 +46,21 @@ pip install git+https://github.com/sofiar/HierNet.git
 
 ## 📊 Datasets
 The hierarchical classification methods implemented in this library were applied to the following datasets:
-### a. Plankton-WHOI
+
+### a. Zooplankton-MNR
+The dataset used here was provided by the Ministry of Natural Resources and Forestry (Ontario, Canada) and it contains pre-labeled images of fresha water zooplankton collected using FlowCam devides. The hierarchical models were constructed following the hierarchy structure outlined below
+
+<p align="center">
+<img width="480" height="270" alt="Flow chart" src="https://github.com/user-attachments/assets/6182850d-0cb8-444f-b0a5-bc0bdfe882b8"  />
+</p>
+
+### b. Plankton-WHOI
 This dataset was built from a subset of the original dataset [WHOI-Plankton dataset (2006 to 2014)](https://darchive.mblwhoilibrary.org/collections/aad045e7-1fcf-5650-82ee-c62bd604d225). It contains marine plankton images. The hierarchical models were constructed following the hierarchy structure outlined below: 
 
 <p align="center">
 <img width="480" height="270" alt="Flow chart" src="https://github.com/user-attachments/assets/9b633f49-46eb-4e3d-aff7-598aa8cb225e" />
 </p>
 
-### b. Zooplankton-MNR
-The dataset used here was provided by the Ministry of Natural Resources and Forestry (Ontario, Canada) and it contains pre-labeled images of fresha water zooplankton collected using FlowCam devides. The hierarchical models were constructed following the hierarchy structure outlined below
-
-<p align="center">
-<img width="480" height="270" alt="Flow chart" src="https://github.com/user-attachments/assets/6182850d-0cb8-444f-b0a5-bc0bdfe882b8"  />
-</p>
 
 ## 📄 References
 Zhu, X., & Bain, M. (2017). B-CNN: Branch Convolutional Neural Network for Hierarchical Classification. ArXiv, abs/1709.09890.
