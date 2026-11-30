@@ -51,8 +51,10 @@ The hierarchical classification methods implemented in this library were applied
 The dataset used here was provided by the Ministry of Natural Resources and Forestry (Ontario, Canada) and it contains pre-labeled images of fresha water zooplankton collected using FlowCam devides. The hierarchical models were constructed following the hierarchy structure outlined below
 
 <p align="center">
-<img width="480" height="270" alt="Flow chart" src="https://github.com/user-attachments/assets/6182850d-0cb8-444f-b0a5-bc0bdfe882b8"  />
+<img width="480" height="270" alt="ZooplanktonChart" src="https://github.com/user-attachments/assets/f21945a8-4cce-44a9-9fc3-6ff8b0b4ab8d" />
 </p>
+
+
 
 ### b. Plankton-WHOI
 This dataset was built from a subset of the original dataset [WHOI-Plankton dataset (2006 to 2014)](https://darchive.mblwhoilibrary.org/collections/aad045e7-1fcf-5650-82ee-c62bd604d225). It contains marine plankton images. The hierarchical models were constructed following the hierarchy structure outlined below: 
