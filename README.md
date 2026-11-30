@@ -41,11 +41,15 @@ pip install git+https://github.com/sofiar/InformedML-CV.git
 ```
 pip install git+https://github.com/sofiar/HierNet.git
 ```
-4. Install any dependencies: Make sure required libraries are installed, including:
-   * `torch`
-   * `seaborn`
-   * `sklearn`
-   * `numpy`
+4. Install the dependencies:
+   * Core library and training scripts: `torch`, `torchvision`, `numpy`, `Pillow`
+   * Analysis notebooks: `pandas`, `matplotlib`, `seaborn`, `scikit-learn`, `joblib` (used in `pre_process_data.ipynb`)
+   * Dashboard: `streamlit`, `plotly`, `pandas`
+
+   ```
+   pip install torch torchvision numpy pillow pandas matplotlib seaborn scikit-learn joblib streamlit plotly
+   ```
+   Note that `InformedML-CV` (step 2) provides the `modular` package used by `model_setup.py` and `bcnn_setup.py` for the training engine.
 
 5. Download the pre-trained weights: the backbone networks (VGG16, ResNet50 and DenseNet121) are initialized with weights pre-trained on [ImageNet](https://www.image-net.org/), as provided by `torchvision`. The library loads them from local files in a `pre_trained_weights/` directory, which is not tracked in this repository:
    * `densenet121-a639ec97.pth`
@@ -59,6 +63,14 @@ pip install git+https://github.com/sofiar/HierNet.git
    wget -P pre_trained_weights https://download.pytorch.org/models/resnet50-0676ba61.pth
    wget -P pre_trained_weights https://download.pytorch.org/models/vgg16-397923af.pth
    ```
+
+
+## 🤗 Deployed model
+
+The production BCNN model for the Zooplankton-MNR dataset (DenseNet121 backbone, 3 levels, trained with the best hyperparameters found by `tune_bcnn.py`) is deployed as an interactive app on Hugging Face. You can upload a zooplankton image and get the predicted class at each level of the hierarchy.
+
+* **App (Hugging Face Space):** [https://huggingface.co/spaces/sofiaruizsuarez/Hierarchical-ZoopClassifier](LINK_TO_SPACE)
+* **Model weights (Hugging Face Hub):** [https://huggingface.co/spaces/sofiaruizsuarez/Hierarchical-ZoopClassifier/tree/main/Weights](LINK_TO_MODEL)
 
 
 ## 📊 Datasets
